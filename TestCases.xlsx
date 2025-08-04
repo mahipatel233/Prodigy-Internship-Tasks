@@ -1,0 +1,8 @@
+| Test Case ID | Test Scenario            | Input A | Input B | Operation | Expected Output | Actual Output | Status |
+| ------------ | ------------------------ | ------- | ------- | --------- | --------------- | ------------- | ------ |
+| TC001        | Add two numbers          | 4       | 5       | +         | 9               | 9             | Pass   |
+| TC002        | Subtract two numbers     | 10      | 6       | -         | 4               | 4             | Pass   |
+| TC003        | Multiply decimal numbers | 2.5     | 3.0     | ×         | 7.5             | 7.5           | Pass   |
+| TC004        | Divide by zero           | 8       | 0       | ÷         | Error Message   | Error Message | Pass   |
+| TC005        | Enter alphabets as input | A       | B       | +         | Invalid Input   | Invalid Input | Pass   |
+| TC006        | Add negative numbers     | -4      | -5      | +         | -9              | -9            | Pass   |
